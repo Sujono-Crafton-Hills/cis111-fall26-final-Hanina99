@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart and Checkout | FreezerRest</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- header -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/FreezerRest_Logo.png" alt="FreezerRest Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="cartcheckout.html">Cart / Checkout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Checkout heading -->
+        <section class="page-heading">
+            <p class="eyebrow">ALMOST THERE!</p>
+            <h1>Cart / Checkout</h1>
+            <p>Choose your FreezerRest model below.</p>
+        </section>
+
+        <!-- Order summary -->
+        <section class="checkout-container">
+
+            <div class="checkout-image">
+                <img id="product-image"
+                     src="images/microwave_small.jpeg"
+                     alt="Selected FreezerRest microwave">
+            </div>
+
+            <div class="checkout-details">
+                <h2>Order Summary</h2>
+
+                <label for="product-select">Select Your Product:</label>
+
+                <select id="product-select">
+                    <option value="small">FreezerRest NE-001s - Small</option>
+                    <option value="medium">FreezerRest NE-001m - Medium</option>
+                    <option value="large">FreezerRest NE-001L - Large</option>
+                </select>
+
+                <div class="price-display">
+                    <p>Price:</p>
+                    <h2 id="product-price">$59.99</h2>
+                </div>
+
+                <p class="limit-notice">
+                    * Item is limited to one per customer.
+                </p>
+
+                <button type="button" id="order-button" class="button">
+                    Order Now
+                </button>
+
+                <p id="checkout-message" class="message" aria-live="polite"></p>
+
+                <a href="shop.html" class="back-link">← Back to Shop</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <p>Contact us: <a href="mailto:FreezerRest@gmail.com">FreezerRest@gmail.com</a></p>
+        <p>&copy; 2026 FreezerRest. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
